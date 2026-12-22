@@ -1,7 +1,8 @@
 ---
 template: home.html
 title: SecureSDP
-description: Software-Defined Perimeter in Go with Bridge-model controllers, per-grant SPA keys (fwknop) and Egida dynamic hardening. Implementation of SecureSDP (IJIS 2024).
+seo_title: "SecureSDP: a Software-Defined Perimeter in Go"
+description: "Software-Defined Perimeter in Go with Bridge-model controllers, Single Packet Authorization and Egida dynamic hardening. Follows SecureSDP (IJIS 2024)."
 hide:
   - navigation
   - toc
