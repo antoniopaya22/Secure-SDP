@@ -1,0 +1,35 @@
+{
+  "title": "SecureSDP: Software-Defined Perimeter with Bridge-model controllers in Go",
+  "description": "Go implementation of SecureSDP, a Software-Defined Perimeter organized after the Bridge model (root and bridged controllers, mutual TLS, fwknop Single Packet Authorization) with dynamic hardening of accepting hosts through Egida. It was developed in a private working copy alongside the article, published in 2026 and updated since. The results of the article were not regenerated with this version.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Payá González, Antonio",
+      "orcid": "0000-0003-3733-3805"
+    }
+  ],
+  "license": "gpl-3.0-only",
+  "keywords": [
+    "software-defined perimeter",
+    "zero trust",
+    "single packet authorization",
+    "fwknop",
+    "mutual TLS",
+    "defense in depth",
+    "security hardening"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s10207-024-00863-7",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://antoniopaya22.github.io/Secure-SDP/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}
