@@ -3,6 +3,7 @@
 [![Paper](https://img.shields.io/badge/IJIS_2024-10.1007%2Fs10207--024--00863--7-0E7490)](https://doi.org/10.1007/s10207-024-00863-7)
 [![CI](https://github.com/antoniopaya22/Secure-SDP/actions/workflows/ci.yml/badge.svg)](https://github.com/antoniopaya22/Secure-SDP/actions/workflows/ci.yml)
 [![Docs](https://github.com/antoniopaya22/Secure-SDP/actions/workflows/docs.yml/badge.svg)](https://antoniopaya22.github.io/Secure-SDP/)
+[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25534284-1682D4)](https://doi.org/10.5281/zenodo.25534284)
 [![License: GPL-3.0](https://img.shields.io/github/license/antoniopaya22/Secure-SDP?color=green)](LICENSE)
 
 **SecureSDP** is a Software-Defined Perimeter written in Go that follows the architecture of the article **[SecureSDP: a novel software-defined perimeter implementation for enhanced network security and scalability](https://doi.org/10.1007/s10207-024-00863-7)** (*International Journal of Information Security* 23, 2024). Controllers are organized after the **Bridge model**: a root controller decides for every domain, and each existing SDP keeps its own bridged controller, which authenticates its members and relays their requests over a mutual-TLS peer link. Accepting hosts stay dark behind a default-drop firewall until a client sends a **Single Packet Authorization** packet (fwknop) with keys the root issued for that grant alone. The controller also drives **dynamic hardening** of each accepting host with [Egida](https://github.com/Egida-Kassandra/egida) and collects Lynis audits.
@@ -78,6 +79,9 @@ If you use SecureSDP, please cite the article (see also [`CITATION.cff`](CITATIO
   doi     = {10.1007/s10207-024-00863-7}
 }
 ```
+
+To cite the software itself, use its Zenodo DOI, which always points to the latest version:
+[10.5281/zenodo.25534284](https://doi.org/10.5281/zenodo.25534284).
 
 ## License
 
